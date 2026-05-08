@@ -6,7 +6,7 @@ import re
 
 # --- 1. 读取与清洗数据 ---
 script_dir = os.path.dirname(os.path.abspath(__file__))
-file_path = os.path.join(script_dir, '总表.xlsx')
+file_path = os.path.join(script_dir, 'summary_table.xlsx')
 
 # 输出文件夹
 OUTPUT_DIR = os.path.join(script_dir, 'line_charts_output')

@@ -129,7 +129,7 @@ def bootstrap_kendall_bca(x, y, *, B: int = 5000, alpha: float = 0.05, rng=None)
 # 1. Load data (same paths as before)
 # ---------------------------------------------------------------------------
 
-data_dir = "F:/Python_code/02程序和数据/02数据/mech_2"
+data_dir = "./data/mech_2"
 paths = {
     "As": os.path.join(data_dir, "As.pkl"),
     "rs": os.path.join(data_dir, "rs.pkl"),
