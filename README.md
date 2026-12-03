@@ -17,7 +17,7 @@ pip install -r requirements.txt
 
 ### Data availability
 
-You can access the data from [Google Drive link](https://drive.google.com/drive/folders/1kKmsI84EWjDOBRXv_e5xaXhE0552LhoG?usp=drive_link). 
+You can access the data from [Google Drive link]([https://drive.google.com/drive/folders/1kKmsI84EWjDOBRXv_e5xaXhE0552LhoG?usp=drive_link](https://drive.google.com/drive/folders/1kKmsI84EWjDOBRXv_e5xaXhE0552LhoG?usp=drive_link)). 
 
 Download the data and put it into the `data` folder.
 
